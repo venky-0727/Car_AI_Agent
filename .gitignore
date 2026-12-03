@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+db.sqlite3
+
+# React
+node_modules/
+dist/
+build/
+
+# Environment files
+.env.local
+.env.development.local
+.env.production.local
+
+# AI database
+chroma_db/
+
+# IDE
+.vscode/
